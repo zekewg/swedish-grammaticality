@@ -27,3 +27,7 @@ Run `python scripts/prepare_data.py --root . --seed 42` to prepare the training 
 ## Train the scorer
 
 Run `python train.py --config configs/train.json --device cpu` after preparing the data. Use `--device mps` or `--device cuda` on supported hardware. The training configuration selects a checkpoint using learner-only validation ROC-AUC.
+
+## Score a text
+
+Place the trained checkpoint in `models/final/`. Run `python predict.py --input upstream/data/test.jsonl --output scores.jsonl` to score the supplied examples. Each output line keeps the input ID and gives a score from 0 to 1.

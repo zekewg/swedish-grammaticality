@@ -1,0 +1,15 @@
+{
+  "format_version": 1,
+  "policy": "sentences",
+  "max_length": 256,
+  "stride": 64,
+  "whole_text_max_length": 1024,
+  "batch_size": 16,
+  "cpu_threads": 4,
+  "dtype": "float32",
+  "blank_text_score": 0,
+  "activation": "sigmoid",
+  "aggregation": "content_token_weighted_mean",
+  "score_semantics": "uncalibrated_acceptability",
+  "sentence_splitter": "sv_rules_v1"
+}
