@@ -1,0 +1,235 @@
+# challenge_museum | Ett besök på museet
+I museets entré möts besökarna av en [stor|stort|adjective_agreement] karta över utställningarna.
+Guiden har [valt|välja|auxiliary_supine] ut några föremål som gruppen ska titta närmare på.
+Två [elever|elev|noun_number] ställer frågor om en gammal modell av hamnen.
+Efter visningen [stannar|stanna|finite_verb] gruppen kvar för att läsa texterna vid montrarna.
+
+# challenge_coast | En promenad längs stranden
+Längs stranden löper en [smal|smalt|adjective_agreement] stig mellan sanden och den låga skogen.
+Samir har [tagit|ta|auxiliary_supine] med en varm jacka eftersom vinden känns kall.
+Vid vattnet ligger tre [båtar|båt|noun_number] uppdragna på små träställningar.
+Han kan [höra|hör|modal_infinitive] vågorna även när stigen svänger bort från havet.
+
+# challenge_science | Ett enkelt försök i klassrummet
+Eleverna ska jämföra hur snabbt vatten svalnar i olika [kärl|kärlet|noun_number].
+Läraren har [ställt|ställa|auxiliary_supine] fram koppar av metall, glas och keramik.
+Varje grupp får en [tydlig|tydligt|adjective_agreement] tabell där resultaten kan skrivas in.
+Nils [läser|läsa|finite_verb] av termometern medan de andra håller reda på tiden.
+Gruppen måste [vänta|väntar|modal_infinitive] lika länge mellan mätningarna för att kunna jämföra dem.
+Efter den sista mätningen har temperaturen [sjunkit|sjunka|auxiliary_supine] i alla koppar.
+De ritar ett [enkelt|enkel|adjective_agreement] diagram med olika färger för de tre materialen.
+En elev som [inte var|var inte|relative_clause_word_order] med från början får försöket förklarat för sig.
+
+# challenge_shop | En leverans till butiken
+I den [lilla|litet|adjective_agreement] butiken vid torget väntar personalen på en ny leverans.
+De har [gjort|göra|auxiliary_supine] plats på lagret genom att flytta några tomma kartonger.
+Chauffören [ringer|ringa|finite_verb] när bilen står utanför den bakre ingången.
+Fyra [pallar|pall|noun_number] ska rullas in innan butiken öppnar för kunderna.
+Personalen kan [kontrollera|kontrollerar|modal_infinitive] innehållet med hjälp av listan som följer med.
+En [skadad|skadat|adjective_agreement] kartong ställs åt sidan så att varorna kan undersökas.
+När allt är uppackat har de [fyllt|fylla|auxiliary_supine] flera av de tomma hyllorna.
+Butikschefen [skriver|skriva|finite_verb] en kort anteckning om leveransen innan dagens arbete fortsätter.
+
+# challenge_train | En resa med nattåget
+På stationen väntar Eva under ett [brett|bred|adjective_agreement] tak tillsammans med andra resenärer.
+Hon har [köpt|köpa|auxiliary_supine] en biljett till nattåget som går norrut.
+En högtalare [meddelar|meddela|finite_verb] att tåget snart rullar in på det andra spåret.
+Eva bär två [väskor|väska|noun_number] och letar efter rätt vagnsnummer.
+Konduktören visar henne en [smal|smalt|adjective_agreement] korridor där sovkupéerna ligger på rad.
+Hon kan [ställa|ställer|modal_infinitive] den större väskan under den nedersta britsen.
+I kupén har någon [lämnat|lämna|auxiliary_supine] en informationsfolder på det lilla bordet.
+Eva [läser|läsa|finite_verb] den medan tåget långsamt lämnar stationen.
+Utanför fönstret passerar flera [mörka|mörkt|adjective_agreement] hus med upplysta fönster.
+Hon tar fram en [tjock|tjockt|adjective_agreement] bok som hon länge velat börja läsa.
+En resenär som [inte hittar|hittar inte|relative_clause_word_order] sin kupé får hjälp ute i korridoren.
+Efter en stund vill Eva [släcka|släcker|modal_infinitive] läslampan och försöka sova.
+När hon vaknar har tåget [stannat|stanna|auxiliary_supine] vid en liten station mellan höga träd.
+Två [personer|person|noun_number] kliver på med kaffemuggar i händerna.
+Morgonljuset [faller|falla|finite_verb] in genom gardinens öppning och gör kupén ljusare.
+Eva packar ihop sina saker och väntar på den [sista|sist|adjective_agreement] delen av resan.
+
+# challenge_choir | Körens repetitionsdag
+Kören samlas i en [ljus|ljust|adjective_agreement] sal med höga fönster och trägolv.
+Dirigenten har [skickat|skicka|auxiliary_supine] ut dagens noter flera dagar i förväg.
+Två [sångare|sångaren|noun_number] kommer tidigt för att ställa stolarna i en halvcirkel.
+De [lämnar|lämna|finite_verb] en bred gång i mitten så att alla lätt kan hitta sin plats.
+På pianot ligger ett [tjockt|tjock|adjective_agreement] häfte med äldre arrangemang.
+Gruppen ska [börja|börjar|modal_infinitive] med några enkla övningar innan den nya sången tas fram.
+Flera medlemmar har [övat|öva|auxiliary_supine] hemma, men några hör melodin för första gången.
+Dirigenten [spelar|spela|finite_verb] varje stämma långsamt så att alla kan följa med.
+En [svår|svårt|adjective_agreement] övergång får upprepas flera gånger under förmiddagen.
+De tre [stämmorna|stämman|noun_number] behöver komma in vid samma punkt utan att skynda.
+En medlem som [inte ser|ser inte|relative_clause_word_order] dirigenten ordentligt byter plats med sin granne.
+Efter pausen kan kören [sjunga|sjunger|modal_infinitive] hela det första avsnittet utan avbrott.
+Dirigenten har [sparat|spara|auxiliary_supine] den sista timmen till ett stycke som alla redan känner.
+Musiken [fyller|fylla|finite_verb] salen medan några besökare lyssnar från dörröppningen.
+När dagen är slut samlar gruppen ihop de [lösa|löst|adjective_agreement] notbladen och stänger fönstren.
+En [nöjd|nöjt|adjective_agreement] sångare stannar kvar en stund för att prata om nästa konsert.
+
+# challenge_birds | Morgonens fågelräkning
+Före soluppgången möts fyra deltagare vid en [liten|litet|adjective_agreement] sjö utanför samhället.
+De har [bestämt|bestämma|auxiliary_supine] sig för att räkna de fåglar som syns från stigen.
+Ledaren Pia [delar|dela|finite_verb] ut tomma protokoll och förklarar hur observationerna ska antecknas.
+I gruppen finns två [nybörjare|nybörjaren|noun_number] som aldrig deltagit i en liknande aktivitet.
+Pia visar dem ett [tydligt|tydlig|adjective_agreement] exempel innan de börjar gå längs stranden.
+Alla ska [hålla|håller|modal_infinitive] ungefär samma tempo så att ingen plats blir helt förbisedd.
+Under natten har vinden [lagt|lägga|auxiliary_supine] sig och vattenytan är nästan stilla.
+En [svag|svagt|adjective_agreement] dimma ligger kvar över den bortre delen av sjön.
+Den första gruppen fåglar [simmar|simma|finite_verb] nära vassen vid en liten vik.
+Tre [deltagare|deltagaren|noun_number] stannar medan den fjärde skriver ner tiden.
+De kan [skilja|skiljer|modal_infinitive] fåglarna åt med hjälp av färg, storlek och rörelser.
+Pia använder en [stark|starkt|adjective_agreement] kikare som hon har tagit med hemifrån.
+Hon har [markerat|markera|auxiliary_supine] flera lämpliga observationsplatser på en karta.
+Gruppen [fortsätter|fortsätta|finite_verb] först när alla är överens om den senaste noteringen.
+Vid nästa plats står två [bänkar|bänk|noun_number] under en stor björk.
+En deltagare tar en [kort|kortt|orthography] paus medan de andra tittar över det öppna vattnet.
+En fågel som [inte syns|syns inte|relative_clause_word_order] från stigen hörs tydligt inne bland träden.
+Pia vill [notera|noterar|modal_infinitive] ljudet separat från de fåglar som gruppen faktiskt har sett.
+Solen har [stigit|stiga|auxiliary_supine] över skogskanten när dimman börjar försvinna.
+Ett [brett|bred|adjective_agreement] område av sjön blir plötsligt lättare att överblicka.
+Nybörjarna [upptäcker|upptäcka|finite_verb] att flera fåglar flyttat sig sedan den första räkningen.
+De måste [jämföra|jämför|modal_infinitive] sina anteckningar för att undvika att räkna samma grupp två gånger.
+Pia har [skrivit|skriva|auxiliary_supine] ner rörelseriktningen vid varje större förflyttning.
+På en [torr|torrt|adjective_agreement] sten nära stranden ligger ett bortglömt fiskeflöte.
+Gruppen [låter|låta|finite_verb] det ligga tills observationen på platsen är avslutad.
+Två [hundägare|hundägaren|noun_number] kommer gående längs stigen och hälsar vänligt.
+De frågar om de kan [passera|passerar|modal_infinitive] utan att störa fåglarna vid vassen.
+När gruppen återvänder har morgonen [blivit|bli|auxiliary_supine] varm nog för att ta av jackorna.
+Pia samlar alla protokoll i en [grön|grönt|adjective_agreement] mapp och räknar sidorna.
+Deltagarna [sätter|sätta|finite_verb] sig vid parkeringen för att jämföra sina observationer.
+De två [nybörjarna|nybörjaren|noun_number] får hjälp att reda ut några osäkra anteckningar.
+Nästa gång vill hela gruppen [besöka|besöker|modal_infinitive] samma platser vid en annan tid på året.
+
+# challenge_pottery | Den första kursen i keramik
+I verkstaden väntar en [lång|långt|adjective_agreement] arbetsbänk med plats för alla kursdeltagare.
+Läraren har [delat|dela|auxiliary_supine] upp leran i lagom stora bitar före lektionen.
+Varje deltagare får två [redskap|redskapet|noun_number] och en liten skål med vatten.
+Läraren [visar|visa|finite_verb] hur leran känns när den är färdig att arbeta med.
+På bordet står ett [färdigt|färdig|adjective_agreement] exempel som gruppen kan undersöka närmare.
+Deltagarna ska [forma|formar|modal_infinitive] en enkel skål utan att använda drejskivan.
+En person har [gjort|göra|auxiliary_supine] liknande arbeten tidigare, men de flesta är nybörjare.
+De [trycker|trycka|finite_verb] försiktigt med tummarna för att skapa en fördjupning i leran.
+En [tunn|tunt|adjective_agreement] kant blir lätt ojämn om händerna arbetar för snabbt.
+Läraren går mellan de fyra [borden|bordet|noun_number] och svarar på frågor.
+Alla kan [prova|provar|modal_infinitive] olika grepp innan de bestämmer hur skålen ska se ut.
+En deltagare har [tryckt|trycka|auxiliary_supine] lite för hårt och får börja om med sin lerklump.
+Hon [skrattar|skratta|finite_verb] åt misstaget och ber om en ny demonstration.
+Det finns ett [lugnt|lugn|adjective_agreement] tempo i rummet trots att många arbetar samtidigt.
+Två [deltagare|deltagaren|noun_number] jämför sina skålar och upptäcker att formerna blivit helt olika.
+En skål som [inte står|står inte|relative_clause_word_order] stadigt får en något bredare botten.
+Läraren vill [visa|visar|modal_infinitive] hur små förändringar kan påverka hela uttrycket.
+Efter en timme har gruppen [skapat|skapa|auxiliary_supine] flera olika former av samma mängd lera.
+De [skriver|skriva|finite_verb] sina namn på små lappar som ska följa varje föremål.
+På en [ledig|ledigt|adjective_agreement] hylla finns plats för arbetena medan de torkar.
+Tre [skålar|skål|noun_number] har fått mönster som tryckts in med träredskap.
+De andra ska [dekoreras|dekorerar|passive_infinitive] vid nästa träff när ytan har blivit fastare.
+Läraren har [sparat|spara|auxiliary_supine] några äldre föremål för att visa olika ytbehandlingar.
+En [mörk|mörkt|adjective_agreement] kopp väcker särskilt många frågor bland deltagarna.
+De [tittar|titta|finite_verb] noga på hur färgen förändras mellan kanten och botten.
+Alla får [skriva|skriver|modal_infinitive] ner vilken behandling de helst vill prova senare.
+När lektionen närmar sig slutet har golvet [blivit|bli|auxiliary_supine] täckt av små lerrester.
+Deltagarna torkar av sina [egna|eget|adjective_agreement] arbetsplatser och lämnar tillbaka redskapen.
+Två [hinkar|hink|noun_number] används för att samla upp smutsigt vatten vid rengöringen.
+Läraren [kontrollerar|kontrollera|finite_verb] att alla föremål står på rätt bricka.
+Gruppen kan [lämna|lämnar|modal_infinitive] verkstaden när bänkarna är rena och redskapen ligger på plats.
+Utanför dörren fortsätter ett [livligt|livlig|adjective_agreement] samtal om vad de vill skapa nästa gång.
+
+# challenge_theatre | Dagen före teaterpremiären
+I den [mörka|mörkt|adjective_agreement] teatersalongen lyser bara några arbetslampor längs väggarna.
+Ensemblen har [kommit|komma|auxiliary_supine] tidigt för att hinna repetera innan kvällens sista genomdrag.
+Regissören [lägger|lägga|finite_verb] sitt manus på en stol framför scenen.
+Två [skådespelare|skådespelaren|noun_number] övar en kort scen medan de andra byter om.
+Bakom ridån står ett [stort|stor|adjective_agreement] skåp som ska föreställa en garderob i föreställningen.
+Teknikern ska [kontrollera|kontrollerar|modal_infinitive] att dörren går att öppna utan att störa scenbytet.
+Han har [fäst|fästa|auxiliary_supine] en liten markering på golvet där skåpet ska stå.
+En [smal|smalt|adjective_agreement] passage lämnas fri bakom möbeln så att alla kan ta sig förbi.
+Vera, som ansvarar för kostymerna, [sorterar|sortera|finite_verb] kläderna i den ordning de ska användas.
+På ett bord ligger tre [hattar|hatt|noun_number] med olika färger och former.
+Skådespelarna måste [lägga|lägger|modal_infinitive] tillbaka varje plagg på rätt plats efter repetitionen.
+Vera har [sytt|sy|auxiliary_supine] fast en lös knapp på en av rockarna.
+Den [röda|rött|adjective_agreement] rocken används bara i den sista delen av pjäsen.
+Regissören [ropar|ropa|finite_verb] upp scenens nummer och ber alla vara beredda.
+Två [lampor|lampa|noun_number] riktas om för att ansiktena ska synas tydligare från salongen.
+En skådespelare som [inte hör|hör inte|relative_clause_word_order] signalen får veta var hon kan ställa sig.
+Gruppen vill [genomföra|genomför|modal_infinitive] hela första akten utan att stanna för små misstag.
+De har [arbetat|arbeta|auxiliary_supine] med samma scener under flera veckor.
+Ändå [uppstår|uppstå|finite_verb] nya frågor när alla delar ska fungera tillsammans.
+Ett [oväntat|oväntad|adjective_agreement] ljud från rekvisitan får två skådespelare att börja skratta.
+Regissören väntar tills rummet blivit tyst och ger en [kort|kortt|orthography] instruktion.
+Den här gången kan gruppen [fortsätta|fortsätter|modal_infinitive] direkt från den föregående repliken.
+Vid pausen har de [spelat|spela|auxiliary_supine] igenom nästan halva föreställningen.
+Vera [bär|bära|finite_verb] ut ett glas vatten till en deltagare som stannar kvar på scenen.
+I foajén väntar två [brickor|bricka|noun_number] med smörgåsar och frukt.
+En [liten|litet|adjective_agreement] grupp diskuterar hur nästa scenbyte kan bli lugnare.
+De vill [flytta|flyttar|modal_infinitive] en stol tidigare så att vägen till dörren blir fri.
+Teknikern har [antecknat|anteckna|auxiliary_supine] den nya ordningen i sitt körschema.
+Efter pausen [möts|mötas|finite_verb] alla framför scenen för en gemensam genomgång.
+Regissören visar ett [tydligt|tydlig|adjective_agreement] exempel på hur pausen mellan två repliker kan användas.
+De tre [skådespelarna|skådespelaren|noun_number] i scenen provar förändringen några gånger.
+En rekvisitadel som [inte behövs|behövs inte|relative_clause_word_order] längre tas bort från arbetsbordet.
+Vera ska [märka|märker|modal_infinitive] de kvarvarande sakerna med mindre etiketter.
+När kvällens genomdrag börjar har salongens arbetslampor [släckts|släckas|auxiliary_supine].
+Scenljuset [förändrar|förändra|finite_verb] rummet och gör miljön mer lik den färdiga föreställningen.
+Den första [långa|långt|adjective_agreement] tystnaden känns annorlunda när alla sitter stilla och lyssnar.
+Två [besökare|besökaren|noun_number] från föreningen ser repetitionen från den bakre raden.
+De får [berätta|berättar|modal_infinitive] efteråt om något var svårt att höra eller förstå.
+Ensemblen har [bestämt|bestämma|auxiliary_supine] att synpunkterna ska samlas innan någon ändring diskuteras.
+Regissören [skriver|skriva|finite_verb] snabbt i marginalen medan sista akten pågår.
+En [stark|starkt|adjective_agreement] ljusförändring markerar övergången till den avslutande scenen.
+Alla kan [känna|känner|modal_infinitive] att tempot blivit jämnare sedan förmiddagens övning.
+När ridån går ner har gruppen [klarat|klara|auxiliary_supine] genomdraget utan något längre avbrott.
+De två [besökarna|besökaren|noun_number] applåderar medan skådespelarna stannar kvar på scenen.
+Regissören [tackar|tacka|finite_verb] alla och går igenom de viktigaste anteckningarna.
+En [kort|kortt|orthography] samling planeras före nästa dags föreställning.
+Vera har [hängt|hänga|auxiliary_supine] tillbaka de sista kläderna när lokalen börjar tömmas.
+Ensemblen lämnar teatern med ett [gemensamt|gemensam|adjective_agreement] ansvar för premiären nästa kväll.
+
+# challenge_canal | En långsam tur på kanalen
+Vid kanalkanten ligger en [liten|litet|adjective_agreement] båt som familjen ska använda under helgen.
+De har [packat|packa|auxiliary_supine] det mesta kvällen innan för att kunna komma iväg tidigt.
+Malin [kontrollerar|kontrollera|finite_verb] väskorna medan hennes bror öppnar båtens lucka.
+Två [korgar|korg|noun_number] med mat ställs på bänken under det låga taket.
+En [bred|brett|adjective_agreement] karta över kanalen läggs i ett genomskinligt fodral.
+De vill [börja|börjar|modal_infinitive] med en kort sträcka och sedan se hur dagen utvecklar sig.
+Familjen har [valt|välja|auxiliary_supine] en helg när de inte behöver skynda tillbaka till staden.
+På kajen står ett [gammalt|gammal|adjective_agreement] trähus som tidigare användes som förråd.
+Malins bror [vinkar|vinka|finite_verb] till en granne innan båten lämnar sin plats.
+Tre [cyklister|cyklist|noun_number] följer grusvägen som löper bredvid vattnet.
+Barnen kan [jämföra|jämför|modal_infinitive] båtens fart med cyklarnas under en kort stund.
+Snart har vägen [svängt|svänga|auxiliary_supine] bort och bara träden syns längs stranden.
+Ett [tätt|tät|adjective_agreement] lövverk speglar sig i det stilla vattnet.
+Malin [pekar|peka|finite_verb] ut en liten öppning där familjen kan stanna senare.
+På kartan finns två [symboler|symbol|noun_number] som visar lämpliga rastplatser i närheten.
+En passage som [inte syns|syns inte|relative_clause_word_order] från båten blir tydlig när de läser kartans markeringar.
+De ska [fortsätta|fortsätter|modal_infinitive] fram till nästa öppna plats innan de tar en paus.
+Under förmiddagen har molnen [tunnats|tunnas|auxiliary_supine] ut och luften känns varmare.
+Ett av barnen [tar|ta|finite_verb] fram en anteckningsbok för att rita det som passerar.
+På sidan växer ett [enkelt|enkel|adjective_agreement] landskap fram med träd, hus och vatten.
+Familjen möter två [andra|annat|adjective_agreement] båtar som går i motsatt riktning.
+Alla vill [hälsa|hälsar|modal_infinitive] när de passerar varandra på den smala sträckan.
+Malin har [lagt|lägga|auxiliary_supine] kameran nära sig så att hon lätt kan nå den.
+Hon [fotograferar|fotografera|finite_verb] en gammal stenmur som nästan döljs av växter.
+På muren sitter tre [fåglar|fågel|noun_number] och tittar ner mot vattnet.
+En [lång|långt|adjective_agreement] rad stolpar visar var en tidigare brygga har legat.
+De kan [urskilja|urskiljer|modal_infinitive] resterna tydligare när båten kommer närmare.
+Vid lunch har familjen [nått|nå|auxiliary_supine] rastplatsen som de såg på kartan.
+Malins bror [stannar|stanna|finite_verb] båten medan de andra gör i ordning maten.
+Ett [runt|rund|adjective_agreement] bord på land har plats för hela sällskapet.
+Två [barn|barnet|noun_number] bär varsin lätt påse från båten till bordet.
+En smörgås som [inte innehåller|innehåller inte|relative_clause_word_order] ost sparas åt den som bett om den.
+Familjen får [sitta|sitter|modal_infinitive] i skuggan medan några andra besökare slår sig ner längre bort.
+Efter lunchen har vinden [ökat|öka|auxiliary_supine] lite, men platsen ligger skyddad bakom träden.
+Barnen [jämför|jämföra|finite_verb] sina teckningar med utsikten från bordet.
+En [gammal|gammalt|adjective_agreement] skylt berättar något om byggnaderna på andra sidan kanalen.
+Två [ord|ordet|noun_number] är svåra att läsa eftersom färgen har flagnat.
+Malin vill [leta|letar|modal_infinitive] efter mer information när de kommer hem.
+Hon har [skrivit|skriva|auxiliary_supine] ner platsens namn i sin telefon.
+När familjen går tillbaka [samlar|samla|finite_verb] de ihop allt som de tagit med till bordet.
+Ett [rent|ren|adjective_agreement] underlag läggs på bänken där barnen ska sitta under nästa sträcka.
+De kan [åka|åker|modal_infinitive] vidare en stund innan det är dags att vända tillbaka.
+Solen har [flyttat|flytta|auxiliary_supine] sig så att skuggorna nu faller från den andra stranden.
+Tre [hus|huset|noun_number] som tidigare låg i skugga syns tydligt mellan träden.
+Malins bror [känner|känna|finite_verb] igen ett av dem från en tidigare utflykt.
+En [lugn|lugnt|adjective_agreement] eftermiddag väntar när båten långsamt vänder tillbaka mot startplatsen.
+Barnen har [fyllt|fylla|auxiliary_supine] flera sidor i sina böcker innan kajen kommer i sikte.
+Familjen lämnar båten med ett [gemensamt|gemensam|adjective_agreement] minne av en dag utan brådska.

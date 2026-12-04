@@ -35,3 +35,7 @@ Place the trained checkpoint in `models/final/`. Run `python predict.py --input 
 ## Evaluate the scorer
 
 Run `GRAMMAR_DEVICE=cpu python upstream/evaluate.py --repo . --input upstream/data/test.jsonl --labels upstream/data/test_labels.jsonl --output scores.jsonl` to score the public starter set. Use `python scripts/evaluate_final.py --device cpu --reports-dir reports/reproduced` after preparing the data and fitting both models.
+
+## Passage scores
+
+The [passage comparison](diagnostics/svdiag_v1/README.md) compares ways to combine sentence scores in longer texts.
