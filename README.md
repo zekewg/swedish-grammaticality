@@ -23,3 +23,7 @@ Run `python scripts/train_baseline.py` from the repository root to fit the basel
 ## Prepare the data
 
 Run `python scripts/prepare_data.py --root . --seed 42` to prepare the training and evaluation splits. Related sentences stay in the same split. Run `python -m pytest -q` to check the split rules.
+
+## Train the scorer
+
+Run `python train.py --config configs/train.json --device cpu` after preparing the data. Use `--device mps` or `--device cuda` on supported hardware. The training configuration selects a checkpoint using learner-only validation ROC-AUC.
