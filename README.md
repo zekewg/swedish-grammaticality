@@ -31,3 +31,7 @@ Run `python train.py --config configs/train.json --device cpu` after preparing t
 ## Score a text
 
 Place the trained checkpoint in `models/final/`. Run `python predict.py --input upstream/data/test.jsonl --output scores.jsonl` to score the supplied examples. Each output line keeps the input ID and gives a score from 0 to 1.
+
+## Evaluate the scorer
+
+Run `GRAMMAR_DEVICE=cpu python upstream/evaluate.py --repo . --input upstream/data/test.jsonl --labels upstream/data/test_labels.jsonl --output scores.jsonl` to score the public starter set. Use `python scripts/evaluate_final.py --device cpu --reports-dir reports/reproduced` after preparing the data and fitting both models.
