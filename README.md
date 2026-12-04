@@ -15,3 +15,7 @@ The original baseline, evaluator and example data are in `upstream/`. [Assignmen
 ```sh
 (cd upstream && python train.py && python evaluate.py)
 ```
+
+## Baseline
+
+Run `python scripts/train_baseline.py` from the repository root to fit the baseline with the pinned encoder.
