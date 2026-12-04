@@ -19,3 +19,7 @@ The original baseline, evaluator and example data are in `upstream/`. [Assignmen
 ## Baseline
 
 Run `python scripts/train_baseline.py` from the repository root to fit the baseline with the pinned encoder.
+
+## Prepare the data
+
+Run `python scripts/prepare_data.py --root . --seed 42` to prepare the training and evaluation splits. Related sentences stay in the same split. Run `python -m pytest -q` to check the split rules.
